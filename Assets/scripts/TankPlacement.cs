@@ -7,7 +7,7 @@ public class TankPlacement : MonoBehaviour
 
     void OnMouseDown()
     {
-        if(isPlased)
+        if(!isPlased)
         {
             GameObject newTank = Instantiate(tank, transform.position, Quaternion.identity);
             isPlased = true;
